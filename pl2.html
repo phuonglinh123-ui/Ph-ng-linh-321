@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Giới thiệu Sách</title>
+<style>
+body {
+  margin: 0;
+  font-family: "Bahnschrift Light Condensed", sans-serif;
+  overflow-x: hidden;
+  color: #333;
+}
+
+/* --- Canvas nền --- */
+#star-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* --- Tiêu đề bóng sáng --- */
+.shadow-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  color: #F0F8FF;
+  text-shadow: 0 0 15px #fff, 0 0 20px #FFD700, 0 0 30px #FFA500;
+  margin-top: 20px;
+}
+.shadow-title2 {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  color: #FFFFFF;
+  text-shadow: 0 0 10px #fff, 0 0 20px #cceeff;
+}
+
+/* --- Khung chữ nổi --- */
+.frame, .frame-small {
+  width: 1158px;
+  padding: 30px;
+  border-radius: 20px;
+  background-color: rgba(240, 248, 255, 0.9);
+  border: 2px solid #2b5c8a;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5), 0 0 20px rgba(43,92,138,0.5);
+  margin: 30px auto;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.frame:hover, .frame-small:hover {
+  transform: translateY(-5px) scale(1.01);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6), 0 0 25px rgba(43,92,138,0.7);
+}
+
+/* --- Chữ trong khung nổi to hơn --- */
+.frame h2, .frame section h2 {
+  font-size: 28px;
+  color: #2b5c8a;
+  text-shadow: 0 0 5px #7fbfff, 0 0 10px #7fbfff, 0 0 15px #7fbfff;
+}
+.frame ul li {
+  font-size: 20px;
+  line-height: 1.6;
+}
+.highlight {
+  font-size: 24px;
+  color: #2b5c8a;
+  font-weight: 700;
+  text-shadow: 0 0 5px #7fbfff, 0 0 10px #7fbfff;
+}
+
+/* --- Hình ảnh --- */
+img {
+  display: block;
+  margin: 0 auto;
+  border-radius: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.anh-phai { float: right; margin-left: 20px; margin-bottom: 15px; width: 300px; height: auto; border-radius: 20px; }
+.frame-img { width: 260px; height: auto; border-radius: 22px; display: block; margin: 0 auto 20px; }
+
+/* --- Blockquote --- */
+.quote {
+  color: #2b5c8a;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 0 5px #7fbfff, 0 0 10px #7fbfff;
+  padding: 20px;
+  border-left: 5px solid #a0e0ff;
+  border-radius: 10px;
+  background-color: rgba(160,224,255,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.quote:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+<body>
+
+<canvas id="star-bg"></canvas>
+
+<h1 class="shadow-title"> ✦LÀM BẠN VỚI BẦU TRỜI✦ </h1>
+<h2 class="shadow-title2"> Nguyễn Nhật Ánh </h2>
+
+<div class="ba">
+  <img src="anh-bia-sach.JPG" alt="Làm bạn với bầu trời" width="725" height="400" class="ba-img">
+  <div class="frame">
+    <img src="anh-1.JPG" alt="Ảnh chân dung" class="anh-phai frame-img">
+    <header>
+      <section>
+        <h3 class="highlight">Tác giả: Nguyễn Nhật Ánh</h3>
+        <ul>
+          <li>Sinh năm: 7/5/1955.</li>
+          <li>Quê quán: Làng Đo Đo, Đà Nẵng (Quảng Nam cũ).</li>
+          <li>Phong cách sáng tác: Giản dị, trong sáng, lãng mạn, gợi nhớ ký ức tuổi thơ và triết lý sống sâu sắc.</li>
+        </ul>
+        <h3 class="highlight">Giá trị tác phẩm:</h3>
+        <ul>
+          <li>Gắn liền với tuổi thơ của nhiều thế hệ độc giả Việt Nam.</li>
+          <li>Một số tác phẩm nổi tiếng được chuyển thành phim: Mắt Biếc, Cô Gái đến từ hôm qua,..</li>
+          <li>Đoạt nhiều giải thưởng: Giải Văn học Trẻ (1990), Giải thưởng Văn học ASEAN (2010) cho "Cho tôi xin một vé đi tuổi thơ".</li>
+        </ul>
+      </section>
+    </header>
+  </div>
+</div>
+
+<div class="frame">
+  <img src="anh-2.JPG" alt="Ảnh sách" class="anh-phai frame-img">
+  <header>
+    <section>
+      <h2>Tóm tắt nội dung</h2>
+      <ul>
+        <li>Làm bạn với bầu trời kể về cậu bé Tèo bị liệt nửa người, dù cuộc sống đầy bất hạnh nhưng Tèo vẫn lạc quan, yêu đời, xem bầu trời và thiên nhiên là bạn, lan tỏa năng lượng tích cực tới những người xung quanh.</li>
+      </ul>
+    </section>
+  </header>
+</div>
+
+<div class="frame">
+  <img src="CNCN.JPG" alt="Cảm nhận cá nhân" class="anh-phai frame-img">
+  <header>
+    <article>
+      <h2>Cảm nhận cá nhân</h2>
+      <ul>
+        <li>Qua câu truyện ta thấy sự hồn nhiên, sâu lắng, ngây thơ trong từng trang truyện. Ngoài những tiếng cười, truyện mang lại nhiều bài học ý nghĩa.</li>
+        <li>Thời gian trôi đi thì dài nhưng cuộc đời ngắn ngủi. Hãy sống cho ngày hôm nay và trân trọng cuộc sống mỗi ngày.</li>
+      </ul>
+    </article>
+  </header>
+</div>
+
+<div class="frame">
+  <img src="anh-3.JPG" alt="Thông tin thú vị" class="anh-phai frame-img">
+  <header>
+    <section>
+      <h2>Thông tin thú vị</h2>
+      <ul>
+        <li>"Làm bạn với bầu trời" là tác phẩm thứ 45, nổi bật với Tèo bị liệt nửa người nhưng có tâm hồn lạc quan phi thường, truyền tải thông điệp chữa lành, tình bạn, gia đình và nghị lực sống qua góc nhìn ngây thơ, giản dị.</li>
+      </ul>
+    </section>
+  </header>
+</div>
+
+<div class="frame-small">
+  <blockquote class="quote">"Khi cuộc đời cho bạn cả trăm lý do để khóc, hãy cho đời thấy bạn có cả ngàn lý do để cười".</blockquote>
+</div>
+
+<script>
+// Canvas nền sao + trăng khuyết
+const canvas = document.getElementById('star-bg');
+const ctx = canvas.getContext('2d');
+let w = canvas.width = window.innerWidth;
+let h = canvas.height = window.innerHeight;
+
+// tạo sao
+const stars = [];
+const numStars = 200;
+for(let i=0;i<numStars;i++){
+  stars.push({
+    x: Math.random()*w,
+    y: Math.random()*h,
+    r: Math.random()*2,
+    speed: Math.random()*0.3 + 0.1
+  });
+}
+
+// trăng khuyết
+let moonX = w - 150;
+let moonY = 100;
+let moonRadius = 50;
+let moonDirection = 0.2;
+
+function drawMoon() {
+  ctx.save();
+  ctx.fillStyle = "#FFD700";
+  ctx.beginPath();
+  ctx.arc(moonX, moonY, moonRadius, 0, Math.PI*2);
+  ctx.fill();
+  ctx.globalCompositeOperation = 'destination-out';
+  ctx.beginPath();
+  ctx.arc(moonX+10, moonY-5, moonRadius, 0, Math.PI*2);
+  ctx.fill();
+  ctx.globalCompositeOperation = 'source-over';
+  ctx.restore();
+}
+
+// vẽ canvas
+function draw() {
+  ctx.fillStyle = "#0b1d3a"; // nền xanh đậm tối
+  ctx.fillRect(0,0,w,h);
+  
+  stars.forEach(s=>{
+    ctx.beginPath();
+    ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+    ctx.fillStyle="white";
+    ctx.fill();
+    s.y += s.speed;
+    if(s.y>h) s.y=0;
+  });
+  
+  moonX += moonDirection;
+  if(moonX> w-100 || moonX< w-200) moonDirection*=-1; // trăng lắc nhẹ
+  drawMoon();
+  
+  requestAnimationFrame(draw);
+}
+draw();
+
+window.addEventListener('resize', ()=>{
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+});
+</script>
+
+</body>
+</html>
